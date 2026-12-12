@@ -1,0 +1,66 @@
+ECOTRACK 3.1 - PARQUE NATURAL METROPOLITANO DE PANAMA
+Aplicacion local con administrador, seguridad y visitante
+
+WINDOWS
+1. Instala Python 3.11 o posterior desde https://www.python.org/downloads/
+   Si el instalador ofrece "Add Python to PATH", marca esa opcion.
+2. Extrae TODO el ZIP en una carpeta de tu PC.
+3. Haz doble clic en INICIAR_ECOTRACK.bat.
+4. La primera vez se crea .venv y se instalan las dependencias con Internet.
+5. Se abrira http://127.0.0.1:5000 en tu navegador. Deja la consola abierta.
+   Para detener el servidor presiona Ctrl+C en la consola.
+
+LINUX / POP!_OS
+En la carpeta extraida ejecuta: bash iniciar_ecotrack.sh
+Si falta venv: sudo apt install python3-venv
+Requiere Python 3.11 o posterior.
+
+ACCESOS DE DEMOSTRACION
+Administrador: usuario admin       contrasena EcoAdmin2026!
+Seguridad:     usuario seguridad   contrasena EcoGuardia2026!
+Visitante:     boton Continuar como visitante, sin cuenta ni datos personales.
+
+Solo el administrador crea, inicia, pausa, acelera o reinicia simulaciones.
+El guardia toma casos disponibles y resuelve los asignados a G-01.
+El visitante activa un recorrido ficticio y ve unicamente su propio registro.
+
+PARA PRESENTAR LOS TRES ROLES A LA VEZ
+Usa perfiles o navegadores distintos, por ejemplo Chrome para admin,
+Edge para seguridad y Firefox o una ventana privada para visitante.
+Las pestanas de un mismo perfil comparten el inicio de sesion.
+Todos deben utilizar la misma direccion y el mismo servidor EcoTrack.
+
+DESDE UN TELEFONO EN LA MISMA RED
+Windows: INICIAR_ECOTRACK.bat --lan
+Linux:   bash iniciar_ecotrack.sh --lan
+Busca la IPv4 de la PC con ipconfig (Windows) o hostname -I (Linux).
+En el telefono abre http://IP_DE_LA_PC:5000.
+La PC y el telefono deben estar en la misma red Wi-Fi. Si Windows pregunta,
+permite Python solo en tu red privada. No necesitas publicar en Internet.
+
+DATOS Y COPIAS
+El servidor crea data/locations.sqlite3 y data/session.key al primer inicio.
+La simulacion se guarda en SQLite y reaparece en pausa al reiniciar.
+Exporta el JSON desde Ajustes para conservar una sesion; solo admin lo importa.
+El mapa, los visitantes, aforos, baterias y alertas son de demostracion.
+No se necesitan PostgreSQL, PostGIS, GPS, Node.js ni claves para la demo.
+No abras dist/index.html directamente: los roles necesitan el servidor local.
+
+Consulta Guia_EcoTrack_Roles.docx y README.md para aprender la estructura,
+las tecnologias, permisos, instalacion manual y guion de presentacion.
+
+NUEVO EN ESTA VERSION
+4 zonas delimitadas, 7 puntos de interes y fichas de acceso.
+Administrador: Simulaciones > Ingreso a zona restringida.
+Elige una zona y un visitante; usa 1x para observar el cruce del perimetro.
+Seguridad: Centro de alertas > Tomar caso > Resolver mi caso.
+El visitante ve su propio aviso y el catalogo publico de zonas.
+Los limites dibujados son ilustrativos, no cartografia oficial.
+
+ACTUALIZAR EN WINDOWS
+Cierra la version anterior con Ctrl+C. Extrae este ZIP en una carpeta NUEVA.
+Abre INICIAR_ECOTRACK.bat de esa carpeta. No copies el entorno .venv anterior.
+Si quieres conservar cuentas y escenario, antes de iniciar copia la carpeta
+data anterior dentro de la nueva; conserva la instalacion original como respaldo.
+Para el telefono, en PowerShell: .\INICIAR_ECOTRACK.bat --lan
+En ipconfig usa la IPv4 de Wi-Fi conectado, no la de WSL o adaptadores virtuales.

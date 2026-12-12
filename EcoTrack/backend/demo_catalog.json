@@ -1,0 +1,962 @@
+{
+  "trails": [
+    {
+      "id": "mono",
+      "name": "Camino del Mono Tití",
+      "short": "Mono Tití",
+      "color": "#27856b",
+      "capacity": 24,
+      "points": [
+        [
+          366,
+          385
+        ],
+        [
+          350,
+          330
+        ],
+        [
+          378,
+          286
+        ],
+        [
+          345,
+          235
+        ],
+        [
+          369,
+          192
+        ],
+        [
+          332,
+          143
+        ],
+        [
+          350,
+          93
+        ],
+        [
+          398,
+          69
+        ],
+        [
+          434,
+          104
+        ],
+        [
+          463,
+          132
+        ]
+      ]
+    },
+    {
+      "id": "cienaguita",
+      "name": "La Cienaguita",
+      "short": "La Cienaguita",
+      "color": "#64a479",
+      "capacity": 18,
+      "points": [
+        [
+          366,
+          385
+        ],
+        [
+          313,
+          369
+        ],
+        [
+          276,
+          330
+        ],
+        [
+          254,
+          278
+        ],
+        [
+          268,
+          230
+        ],
+        [
+          246,
+          183
+        ],
+        [
+          284,
+          149
+        ],
+        [
+          332,
+          143
+        ]
+      ]
+    },
+    {
+      "id": "caobos",
+      "name": "Los Caobos",
+      "short": "Los Caobos",
+      "color": "#b49463",
+      "capacity": 16,
+      "points": [
+        [
+          465,
+          421
+        ],
+        [
+          492,
+          382
+        ],
+        [
+          544,
+          358
+        ],
+        [
+          573,
+          315
+        ],
+        [
+          548,
+          269
+        ],
+        [
+          505,
+          246
+        ],
+        [
+          469,
+          282
+        ],
+        [
+          475,
+          330
+        ],
+        [
+          492,
+          382
+        ]
+      ]
+    },
+    {
+      "id": "roble",
+      "name": "El Roble",
+      "short": "El Roble",
+      "color": "#6b8baf",
+      "capacity": 20,
+      "points": [
+        [
+          410,
+          476
+        ],
+        [
+          402,
+          438
+        ],
+        [
+          366,
+          385
+        ]
+      ]
+    },
+    {
+      "id": "guayacanes",
+      "name": "Los Guayacanes",
+      "short": "Los Guayacanes",
+      "color": "#a08bb7",
+      "capacity": 12,
+      "points": [
+        [
+          402,
+          438
+        ],
+        [
+          437,
+          443
+        ],
+        [
+          465,
+          421
+        ]
+      ]
+    },
+    {
+      "id": "dorothy",
+      "name": "Dorothy Wilson",
+      "short": "Dorothy Wilson",
+      "color": "#ab946e",
+      "capacity": 12,
+      "points": [
+        [
+          410,
+          476
+        ],
+        [
+          440,
+          488
+        ],
+        [
+          468,
+          472
+        ],
+        [
+          451,
+          450
+        ],
+        [
+          427,
+          457
+        ],
+        [
+          410,
+          476
+        ]
+      ]
+    },
+    {
+      "id": "momotides",
+      "name": "Los Momótides",
+      "short": "Los Momótides",
+      "color": "#7f9a66",
+      "capacity": 16,
+      "points": [
+        [
+          343,
+          493
+        ],
+        [
+          304,
+          472
+        ],
+        [
+          264,
+          474
+        ],
+        [
+          234,
+          449
+        ],
+        [
+          215,
+          468
+        ],
+        [
+          241,
+          502
+        ],
+        [
+          285,
+          519
+        ],
+        [
+          324,
+          515
+        ],
+        [
+          343,
+          493
+        ]
+      ]
+    }
+  ],
+  "scenarios": {
+    "normal": {
+      "name": "Recorrido normal",
+      "label": "Dentro del sendero",
+      "status": "safe",
+      "description": "Los visitantes avanzan por el recorrido elegido sin incidencias."
+    },
+    "offtrail": {
+      "name": "Salida del sendero",
+      "label": "Fuera del sendero",
+      "status": "warning",
+      "description": "Un visitante se desvía y se genera una alerta de ubicación."
+    },
+    "sos": {
+      "name": "Solicitud de auxilio",
+      "label": "Solicitud de auxilio",
+      "status": "danger",
+      "description": "Un visitante activa SOS. Asigna un guardaparque y resuelve el incidente."
+    },
+    "signal": {
+      "name": "Pérdida de señal",
+      "label": "Sin señal",
+      "status": "offline",
+      "description": "Un dispositivo deja de reportar; se conserva su última posición."
+    },
+    "crowd": {
+      "name": "Alta afluencia",
+      "label": "Aforo elevado",
+      "status": "crowded",
+      "description": "Un grupo supera la capacidad de demostración del sendero."
+    },
+    "restricted": {
+      "name": "Ingreso a zona restringida",
+      "label": "Acceso restringido",
+      "status": "restricted",
+      "description": "Un visitante cruza un perímetro delimitado y genera una alerta para seguridad."
+    }
+  },
+  "statusLabels": {
+    "safe": "En sendero",
+    "warning": "Desvío",
+    "danger": "Auxilio",
+    "offline": "Sin señal",
+    "crowded": "Aforo elevado",
+    "finished": "Finalizado",
+    "approaching": "En aproximación",
+    "restricted": "Zona restringida"
+  },
+  "seed": {
+    "version": 2,
+    "time": 0,
+    "dayStart": "09:00",
+    "running": false,
+    "speed": 1,
+    "nextId": 39,
+    "nextAlert": 3,
+    "visitors": [
+      {
+        "id": "V-001",
+        "name": "Visitante 001",
+        "trail": "mono",
+        "progress": 0.06,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 62,
+        "pace": 0.00055,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-002",
+        "name": "Visitante 002",
+        "trail": "cienaguita",
+        "progress": 0.197,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 79,
+        "pace": 0.00065,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-003",
+        "name": "Visitante 003",
+        "trail": "caobos",
+        "progress": 0.334,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 96,
+        "pace": 0.00075,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-004",
+        "name": "Visitante 004",
+        "trail": "roble",
+        "progress": 0.47100000000000003,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 59,
+        "pace": 0.0008500000000000001,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-005",
+        "name": "Visitante 005",
+        "trail": "guayacanes",
+        "progress": 0.6080000000000001,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 76,
+        "pace": 0.00045,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-006",
+        "name": "Visitante 006",
+        "trail": "dorothy",
+        "progress": 0.7450000000000001,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 93,
+        "pace": 0.00055,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-007",
+        "name": "Visitante 007",
+        "trail": "momotides",
+        "progress": 0.002000000000000113,
+        "status": "warning",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 56,
+        "pace": 0.00065,
+        "offset": [
+          28,
+          -20
+        ]
+      },
+      {
+        "id": "V-008",
+        "name": "Visitante 008",
+        "trail": "mono",
+        "progress": 0.13900000000000012,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 73,
+        "pace": 0.00075,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-009",
+        "name": "Visitante 009",
+        "trail": "cienaguita",
+        "progress": 0.27600000000000013,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 90,
+        "pace": 0.0008500000000000001,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-010",
+        "name": "Visitante 010",
+        "trail": "caobos",
+        "progress": 0.41300000000000014,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 53,
+        "pace": 0.00045,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-011",
+        "name": "Visitante 011",
+        "trail": "roble",
+        "progress": 0.5500000000000002,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 70,
+        "pace": 0.00055,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-012",
+        "name": "Visitante 012",
+        "trail": "guayacanes",
+        "progress": 0.6870000000000002,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 87,
+        "pace": 0.00065,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-013",
+        "name": "Visitante 013",
+        "trail": "dorothy",
+        "progress": 0.8240000000000002,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 50,
+        "pace": 0.00075,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-014",
+        "name": "Visitante 014",
+        "trail": "momotides",
+        "progress": 0.08100000000000018,
+        "status": "offline",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 67,
+        "pace": 0.0008500000000000001,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-015",
+        "name": "Visitante 015",
+        "trail": "mono",
+        "progress": 0.2180000000000002,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 84,
+        "pace": 0.00045,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-016",
+        "name": "Visitante 016",
+        "trail": "cienaguita",
+        "progress": 0.3550000000000002,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 47,
+        "pace": 0.00055,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-017",
+        "name": "Visitante 017",
+        "trail": "caobos",
+        "progress": 0.4920000000000002,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 64,
+        "pace": 0.00065,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-018",
+        "name": "Visitante 018",
+        "trail": "roble",
+        "progress": 0.6290000000000002,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 81,
+        "pace": 0.00075,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-019",
+        "name": "Visitante 019",
+        "trail": "guayacanes",
+        "progress": 0.7660000000000002,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 98,
+        "pace": 0.0008500000000000001,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-020",
+        "name": "Visitante 020",
+        "trail": "dorothy",
+        "progress": 0.023000000000000242,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 61,
+        "pace": 0.00045,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-021",
+        "name": "Visitante 021",
+        "trail": "momotides",
+        "progress": 0.16000000000000025,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 78,
+        "pace": 0.00055,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-022",
+        "name": "Visitante 022",
+        "trail": "mono",
+        "progress": 0.29700000000000026,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 95,
+        "pace": 0.00065,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-023",
+        "name": "Visitante 023",
+        "trail": "cienaguita",
+        "progress": 0.4340000000000003,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 58,
+        "pace": 0.00075,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-024",
+        "name": "Visitante 024",
+        "trail": "caobos",
+        "progress": 0.5710000000000003,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 75,
+        "pace": 0.0008500000000000001,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-025",
+        "name": "Visitante 025",
+        "trail": "roble",
+        "progress": 0.7080000000000003,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 92,
+        "pace": 0.00045,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-026",
+        "name": "Visitante 026",
+        "trail": "guayacanes",
+        "progress": 0.8450000000000003,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 55,
+        "pace": 0.00055,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-027",
+        "name": "Visitante 027",
+        "trail": "dorothy",
+        "progress": 0.10200000000000031,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 72,
+        "pace": 0.00065,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-028",
+        "name": "Visitante 028",
+        "trail": "momotides",
+        "progress": 0.23900000000000032,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 89,
+        "pace": 0.00075,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-029",
+        "name": "Visitante 029",
+        "trail": "mono",
+        "progress": 0.37600000000000033,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 52,
+        "pace": 0.0008500000000000001,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-030",
+        "name": "Visitante 030",
+        "trail": "cienaguita",
+        "progress": 0.5130000000000003,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 69,
+        "pace": 0.00045,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-031",
+        "name": "Visitante 031",
+        "trail": "caobos",
+        "progress": 0.6499999999999999,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 86,
+        "pace": 0.00055,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-032",
+        "name": "Visitante 032",
+        "trail": "roble",
+        "progress": 0.7869999999999995,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 49,
+        "pace": 0.00065,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-033",
+        "name": "Visitante 033",
+        "trail": "guayacanes",
+        "progress": 0.04399999999999993,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 66,
+        "pace": 0.00075,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-034",
+        "name": "Visitante 034",
+        "trail": "dorothy",
+        "progress": 0.18100000000000038,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 83,
+        "pace": 0.0008500000000000001,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-035",
+        "name": "Visitante 035",
+        "trail": "momotides",
+        "progress": 0.31799999999999995,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 46,
+        "pace": 0.00045,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-036",
+        "name": "Visitante 036",
+        "trail": "mono",
+        "progress": 0.4549999999999995,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 63,
+        "pace": 0.00055,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-037",
+        "name": "Visitante 037",
+        "trail": "cienaguita",
+        "progress": 0.592,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 80,
+        "pace": 0.00065,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "V-038",
+        "name": "Visitante 038",
+        "trail": "caobos",
+        "progress": 0.7290000000000004,
+        "status": "safe",
+        "entered": 0,
+        "lastSeen": 0,
+        "battery": 97,
+        "pace": 0.00075,
+        "offset": [
+          0,
+          0
+        ]
+      }
+    ],
+    "alerts": [
+      {
+        "id": "ALT-002",
+        "visitor": "V-014",
+        "trail": "momotides",
+        "kind": "signal",
+        "title": "Sin señal",
+        "severity": "warning",
+        "state": "open",
+        "time": 0,
+        "assigned": null,
+        "resolvedAt": null
+      },
+      {
+        "id": "ALT-001",
+        "visitor": "V-007",
+        "trail": "momotides",
+        "kind": "offtrail",
+        "title": "Fuera del sendero",
+        "severity": "warning",
+        "state": "open",
+        "time": 0,
+        "assigned": null,
+        "resolvedAt": null
+      }
+    ],
+    "events": [
+      {
+        "id": "E-0-2",
+        "time": 0,
+        "message": "Sin señal · V-014",
+        "type": "alert"
+      },
+      {
+        "id": "E-0-1",
+        "time": 0,
+        "message": "Fuera del sendero · V-007",
+        "type": "alert"
+      },
+      {
+        "id": "E-0-0",
+        "time": 0,
+        "message": "Jornada de demostración preparada",
+        "type": "system"
+      }
+    ],
+    "history": [
+      {
+        "time": 0,
+        "active": 38,
+        "safe": 36,
+        "alerts": 2
+      }
+    ],
+    "selectedTrail": "all",
+    "settings": {
+      "capacity": 118,
+      "warningDistance": 15,
+      "signalTimeout": 60
+    },
+    "guards": [
+      {
+        "id": "G-01",
+        "name": "Guardaparque 01"
+      },
+      {
+        "id": "G-02",
+        "name": "Guardaparque 02"
+      },
+      {
+        "id": "G-03",
+        "name": "Guardaparque 03"
+      }
+    ]
+  }
+}

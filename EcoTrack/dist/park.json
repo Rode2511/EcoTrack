@@ -1,0 +1,413 @@
+{
+  "version": 1,
+  "coordinateSystem": "Plano SVG ilustrativo de 800 por 570 unidades; no son coordenadas GPS",
+  "notice": "Los lugares son referencias del parque. Todos los polígonos y posiciones son ilustrativos; no representan límites oficiales ni disponibilidad actual de acceso.",
+  "boundary": [
+    [
+      156,
+      400
+    ],
+    [
+      145,
+      312
+    ],
+    [
+      158,
+      215
+    ],
+    [
+      205,
+      121
+    ],
+    [
+      282,
+      48
+    ],
+    [
+      374,
+      23
+    ],
+    [
+      465,
+      48
+    ],
+    [
+      508,
+      115
+    ],
+    [
+      566,
+      159
+    ],
+    [
+      626,
+      222
+    ],
+    [
+      649,
+      311
+    ],
+    [
+      628,
+      407
+    ],
+    [
+      640,
+      500
+    ],
+    [
+      605,
+      548
+    ],
+    [
+      475,
+      550
+    ],
+    [
+      375,
+      545
+    ],
+    [
+      274,
+      550
+    ],
+    [
+      204,
+      520
+    ],
+    [
+      174,
+      461
+    ]
+  ],
+  "zones": [
+    {
+      "id": "conservacion",
+      "name": "Zona de conservación",
+      "short": "Conservación",
+      "type": "protected",
+      "typeLabel": "Protección ambiental",
+      "restricted": true,
+      "access": "Sin acceso público en la demo",
+      "description": "Sector de conservación de fauna y vegetación para demostrar un área no transitable. Este sector es ficticio, no una zonificación oficial del parque.",
+      "rule": "Permanece en los senderos. El ingreso al polígono genera una alerta simulada.",
+      "polygon": [
+        [
+          177,
+          142
+        ],
+        [
+          219,
+          147
+        ],
+        [
+          235,
+          184
+        ],
+        [
+          226,
+          236
+        ],
+        [
+          183,
+          248
+        ],
+        [
+          160,
+          208
+        ]
+      ],
+      "label": [
+        196,
+        183
+      ],
+      "target": [
+        197,
+        199
+      ],
+      "trail": "cienaguita",
+      "source": null,
+      "basis": "Zona y restricción creadas para la demostración."
+    },
+    {
+      "id": "investigacion",
+      "name": "Área de investigación del dosel",
+      "short": "Investigación",
+      "type": "restricted",
+      "typeLabel": "Acceso controlado",
+      "restricted": true,
+      "access": "Solo personal autorizado en la demo",
+      "description": "Representa un área operativa asociada al estudio del dosel. La grúa real se utiliza para investigación y actividades educativas coordinadas; el perímetro mostrado es ficticio.",
+      "rule": "En esta demostración, los visitantes no tienen autorización para entrar. El guardia atiende cualquier ingreso.",
+      "polygon": [
+        [
+          408,
+          205
+        ],
+        [
+          459,
+          187
+        ],
+        [
+          487,
+          211
+        ],
+        [
+          479,
+          242
+        ],
+        [
+          440,
+          259
+        ],
+        [
+          411,
+          238
+        ]
+      ],
+      "label": [
+        445,
+        213
+      ],
+      "target": [
+        447,
+        225
+      ],
+      "trail": "mono",
+      "source": "https://parquemetropolitano.org/grua-de-estudio-del-dosel-del-bosque/",
+      "basis": "Lugar real; perímetro y regla de alerta definidos para la demo."
+    },
+    {
+      "id": "vivero",
+      "name": "Vivero e invernadero",
+      "short": "Vivero",
+      "type": "restricted",
+      "typeLabel": "Acceso restringido",
+      "restricted": true,
+      "access": "Solo personal autorizado",
+      "description": "El procedimiento de entrada publicado por el parque identifica el acceso del vivero e invernadero como no habilitado para visitantes. La ubicación y la forma dibujadas aquí son ilustrativas.",
+      "rule": "El ingreso de un visitante simulado a este perímetro genera una alerta de acceso restringido.",
+      "polygon": [
+        [
+          536,
+          463
+        ],
+        [
+          588,
+          459
+        ],
+        [
+          610,
+          484
+        ],
+        [
+          598,
+          515
+        ],
+        [
+          540,
+          519
+        ],
+        [
+          519,
+          493
+        ]
+      ],
+      "label": [
+        566,
+        477
+      ],
+      "target": [
+        565,
+        493
+      ],
+      "trail": "dorothy",
+      "source": "https://cdn.parquemetropolitano.org/wp-content/uploads/PNM-PRO-AC-001_Procedimiento_de_Entrada.pdf",
+      "basis": "Referencia de acceso: procedimiento del parque, páginas 5 y 6. Perímetro ficticio."
+    },
+    {
+      "id": "recepcion",
+      "name": "Área de recepción de visitantes",
+      "short": "Recepción",
+      "type": "public",
+      "typeLabel": "Uso público",
+      "restricted": false,
+      "access": "Ingreso mediante registro",
+      "description": "Sector de recepción de ejemplo junto al Centro de Visitantes. El acceso real al parque se rige por sus horarios, registro e indicaciones del personal.",
+      "rule": "Zona transitable en la demostración. No genera alertas de ingreso restringido.",
+      "polygon": [
+        [
+          382,
+          462
+        ],
+        [
+          438,
+          455
+        ],
+        [
+          470,
+          483
+        ],
+        [
+          457,
+          523
+        ],
+        [
+          378,
+          530
+        ],
+        [
+          350,
+          504
+        ]
+      ],
+      "label": [
+        409,
+        513
+      ],
+      "target": [
+        410,
+        489
+      ],
+      "trail": "roble",
+      "source": "https://cdn.parquemetropolitano.org/wp-content/uploads/PNM-PRO-AC-001_Procedimiento_de_Entrada.pdf",
+      "basis": "Centro de Visitantes real; sector dibujado de ejemplo."
+    }
+  ],
+  "points": [
+    {
+      "id": "centro",
+      "name": "Centro de Visitantes",
+      "short": "Centro de Visitantes",
+      "category": "Acceso y orientación",
+      "icon": "home",
+      "position": [
+        410,
+        476
+      ],
+      "label": [
+        405,
+        443
+      ],
+      "anchor": "end",
+      "description": "Referencia del punto de registro y orientación para el ingreso al parque. Posición ilustrativa.",
+      "access": "Consultar el registro y las indicaciones del parque.",
+      "source": "https://cdn.parquemetropolitano.org/wp-content/uploads/PNM-PRO-AC-001_Procedimiento_de_Entrada.pdf"
+    },
+    {
+      "id": "castillo",
+      "name": "Búnker El Castillo",
+      "short": "El Castillo",
+      "category": "Sitio histórico",
+      "icon": "landmark",
+      "position": [
+        327,
+        405
+      ],
+      "label": [
+        309,
+        414
+      ],
+      "anchor": "end",
+      "description": "Edificio histórico descrito por el parque en su reseña del pasado militar. Esta marca permite consultar su historia y las condiciones de visita.",
+      "access": "Consulta al personal las condiciones de visita. El marcador no confirma acceso al interior.",
+      "source": "https://parquemetropolitano.org/huellas-de-nuestro-pasado/"
+    },
+    {
+      "id": "grua",
+      "name": "Grúa de estudio del dosel",
+      "short": "Grúa del dosel",
+      "category": "Investigación",
+      "icon": "crane",
+      "position": [
+        447,
+        235
+      ],
+      "label": [
+        505,
+        215
+      ],
+      "anchor": "start",
+      "zoneId": "investigacion",
+      "description": "Referencia de la grúa para estudiar el dosel del bosque y realizar actividades educativas coordinadas.",
+      "access": "Acceso controlado en la demostración; las condiciones reales deben consultarse al parque.",
+      "source": "https://parquemetropolitano.org/grua-de-estudio-del-dosel-del-bosque/"
+    },
+    {
+      "id": "cedro",
+      "name": "Mirador Cerro Cedro",
+      "short": "Cerro Cedro",
+      "category": "Mirador",
+      "icon": "mountain",
+      "position": [
+        463,
+        132
+      ],
+      "label": [
+        480,
+        113
+      ],
+      "anchor": "start",
+      "description": "Punto panorámico citado en la información oficial del parque. Ubicación ilustrativa.",
+      "access": "Consulta cierres y horarios vigentes antes de visitar.",
+      "source": "https://parquemetropolitano.org/miradores/"
+    },
+    {
+      "id": "trinos",
+      "name": "Mirador Los Trinos",
+      "short": "Los Trinos",
+      "category": "Mirador",
+      "icon": "mountain",
+      "position": [
+        345,
+        235
+      ],
+      "label": [
+        328,
+        224
+      ],
+      "anchor": "end",
+      "description": "Mirador asociado al Camino del Mono Tití en la información del parque. Posición ilustrativa.",
+      "access": "Consulta cierres y horarios vigentes antes de visitar.",
+      "source": "https://parquemetropolitano.org/miradores/"
+    },
+    {
+      "id": "caobos",
+      "name": "Mirador Los Caobos",
+      "short": "Mirador Los Caobos",
+      "category": "Mirador",
+      "icon": "mountain",
+      "position": [
+        548,
+        269
+      ],
+      "label": [
+        563,
+        253
+      ],
+      "anchor": "start",
+      "description": "Punto de observación del paisaje y la vegetación del sendero Los Caobos. Posición ilustrativa.",
+      "access": "Respeta las indicaciones y los senderos habilitados.",
+      "source": "https://parquemetropolitano.org/miradores/"
+    },
+    {
+      "id": "jicotea",
+      "name": "Lagunita Jicotea",
+      "short": "Lagunita Jicotea",
+      "category": "Interés natural",
+      "icon": "water",
+      "position": [
+        289,
+        375
+      ],
+      "label": [
+        272,
+        356
+      ],
+      "anchor": "end",
+      "description": "Referencia de un punto de interés natural publicado en el mapa del parque. No implica autorización para ingresar al agua.",
+      "access": "Observación desde las áreas que indique el parque.",
+      "source": "https://parquemetropolitano.org/"
+    }
+  ]
+}
